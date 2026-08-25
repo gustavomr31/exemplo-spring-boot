@@ -1,4 +1,4 @@
-package br.senac.tads.dws.controller;
+package br.senac.tads.dws.exemplo_spring_boot.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
